@@ -1,0 +1,19 @@
+{
+  "name": "whisper-transcript",
+  "version": "1.0.0",
+  "description": "CLI tool to transcribe Arabic audio files using OpenAI's Whisper API",
+  "main": "index.js",
+  "bin": {
+    "whisper-transcript": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.7.0"
+  }
+}
